@@ -2,6 +2,9 @@
 
 React app for comparing truck routes by weather risk, load weight and travel time. The user enters an origin, destination, departure time and load weight, and gets up to three routes on a map with a recommendation.
 
+- Live app: https://spotter-assessment-frontend.vercel.app
+- Backend repository: https://github.com/areesh-ali/spotter-assessment-backend
+
 Built with Vite, React, TypeScript and MapLibre GL (through react-map-gl). The basemap is OpenFreeMap Positron. Routing, geocoding and weather all come from the backend API.
 
 ## Run
